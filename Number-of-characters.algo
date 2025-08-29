@@ -1,0 +1,17 @@
+ALGORITHM Numberofcharacters
+VAR:
+num1, num2, num3, num4, num5, num6: INTEGER;
+BEGIN
+    Read(num1);
+    Read(num2);
+    Read(num3);
+    Read(num4);
+    Read(num5);
+    Read(num6);
+    sum := num1 + num2 + num3 + num4 + num5 + num6;
+    Write("Number of characters:", sum);
+    Write("Average:", sum / 6);
+    Write("Maximum:", max(num1, num2, num3, num4, num5, num6));
+    Write("Minimum:", min(num1, num2, num3, num4, num5, num6));
+    
+END
